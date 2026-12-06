@@ -1,0 +1,28 @@
+{
+  "name": "portal-noticias-gold",
+  "version": "1.0.0",
+  "description": "AURUM NEWS — The Gold Standard in Global Journalism (NewsData.io + Express + Vercel Serverless + TTS)",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "keywords": [
+    "news",
+    "newsdata",
+    "express",
+    "vercel",
+    "tts",
+    "journalism",
+    "aurum-news"
+  ],
+  "author": "Ing. Juancito Peña Vizcaíno",
+  "license": "MIT",
+  "dependencies": {
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
